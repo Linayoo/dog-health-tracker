@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+.venv/
+venv/
+
+# Database
+backend/pgdata/
+
+# Uploads
+backend/uploads/
+
+# Node
+node_modules/
+frontend/node_modules/
+
+# Expo
+.expo/
+frontend/.expo/
+dist/
+frontend/dist/
+
+# ML weights (large binary — distribute separately)
+backend/app/ml/weights/
+
+# OS
+.DS_Store

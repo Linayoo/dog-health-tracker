@@ -1,0 +1,42 @@
+{
+  "expo": {
+    "name": "Dog Health Tracker",
+    "slug": "dog-health-tracker",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.miri.doghealthtracker",
+      "infoPlist": {
+        "NSCameraUsageDescription": "We use the camera so you can photograph your dog's stool for AI analysis.",
+        "NSPhotoLibraryUsageDescription": "We access your photo library so you can pick stool photos for analysis.",
+        "NSLocationWhenInUseUsageDescription": "We use your location to log local weather and pollen with each entry."
+      }
+    },
+    "android": {
+      "package": "com.miri.doghealthtracker",
+      "permissions": ["CAMERA", "ACCESS_FINE_LOCATION"]
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Allow access to photos to analyze your dog's stool.",
+          "cameraPermission": "Allow camera access to photograph your dog's stool."
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "Allow location access to log weather data."
+        }
+      ]
+    ]
+  }
+}
